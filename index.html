@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index</title>
+    <link rel="Stylesheet" href="CSS/Style.css">
+</head>
+<body>
+
+    <div id="Crud">
+        <div class="head">
+            <h1>Crud System</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae nihil vero minus, eos aut consequuntur.</p>
+        </div> <!--head-->
+
+        <div class="inputs">
+            <input type="text" onkeyup="getTotal()" id="Title" placeholder="Title">
+            <div id="Total">
+                <input type="number" onkeyup="getTotal()" id="Price" placeholder="Price">
+                <input type="number" onkeyup="getTotal()" id="Taxes" placeholder="Taxes">
+                <input type="number" onkeyup="getTotal()" id="Ads" placeholder="Ads">
+                <input type="number" onkeyup="getTotal()" id="Discount" placeholder="Discount">
+                <span id="span"></span>
+            </div> <!--total-->
+            <input type="text" onkeyup="getTotal()" id="Category" placeholder="Category">
+            <input type="number" onkeyup="getTotal()" id="Count" placeholder="Count">
+            <button id="btnCreate">Create</button>
+            <input type="text" onkeyup="getTotal()" id="Search" placeholder="Search">
+            <div class="Search">
+                <button id="SearchCat">Search By Category</button>
+                <button id="SearchName">Search By Name</button>
+            </div> 
+        </div> <!--inputs-->
+
+
+        <div class="Output">
+            <table>
+                <tr>
+                    <th>ID</th>
+                    <th>TITLE</th>
+                    <th>PRICE</th>
+                    <th>TAXES</th>
+                    <th>ADS</th>
+                    <th>Discount</th>
+                    <th>TOTAL</th>
+                    <th>CATEGORY</th>
+                    <th>UPDATE</th>
+                    <th>DELETE</th>
+                </tr>
+            </table>
+        </div>
+
+
+    </div> <!--Crud-->
+    <script src="Java Script/Script.js"></script>
+</body>
+</html>
+
